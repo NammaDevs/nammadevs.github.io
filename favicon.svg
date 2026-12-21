@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <title>NammaDevs</title>
+  <rect width="16" height="16" rx="3.25" fill="#0b0e11"/>
+  <path fill="#64efbf" d="M1.25 13V3H4L9 10.5H10L8.25 13H7.5L3.75 7.25V13Z"/>
+  <path fill="#89bfff" d="M7 5.25V3H11.5L15 7V9L11.5 13H7.5L9 10.5H10.5L12.75 8L10.5 5.5H9.5V9Z"/>
+</svg>

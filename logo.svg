@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" fill="#64efbf">
+  <title>NammaDevs</title>
+  <path id="n" d="M0 46V2Q0 0 2 0H12Q13 0 13.9 1.2L40 36H41L35 48H34L12 18.667V46Q12 48 10 48H2Q0 48 0 46Z"/>
+  <g fill="#89bfff">
+    <path id="d" d="M29 13V2Q29 0 31 0H51Q52.5 0 53.5 1L71 18.5Q72 19.5 72 21V27Q72 28.5 71 29.5L53.5 47Q52.5 48 51 48H34L40 36H47L59 24L47 12H41V29Z"/>
+  </g>
+</svg>
